@@ -1,0 +1,19 @@
+# Swap files
+*.swp
+*.swo
+*~
+
+# Environment
+.envrc
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
